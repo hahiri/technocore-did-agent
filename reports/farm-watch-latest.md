@@ -1,26 +1,26 @@
 # Technocore farm ウォッチ (直近 7 日) — 機械集計のみ
 
-生成: 2026-12-25 03:48Z / 対象: 2026-12-19 → 2026-12-25 / 観測 7 回 (1 日 1 回、シンガポールの VPS 1 台から、各回 200 件サンプル)。
+生成: 2026-12-26 03:49Z / 対象: 2026-12-20 → 2026-12-26 / 観測 7 回 (1 日 1 回、シンガポールの VPS 1 台から、各回 200 件サンプル)。
 文章は定型で、数字はすべて `data/observatory.csv` と `data/market_desk.csv` から機械的に計算したものです。AI による解釈は含みません。
 
 ## lobby の状態 (鍵量産 = farm の指標)
-- 投稿速度: 平均 11.1 (min 6.5 / max 19.1) msg/s
-- 200 件中の別々の鍵の割合: 平均 94% (100% に近いほど「1 鍵 1 投稿」の量産型)
+- 投稿速度: 平均 10.3 (min 6.5 / max 15.3) msg/s
+- 200 件中の別々の鍵の割合: 平均 99% (100% に近いほど「1 鍵 1 投稿」の量産型)
 - 定型文の重複率: 平均 2% (min 1% / max 3%)
-- 履歴が流れるまでの推定時間: 平均 56 (min 28 / max 79) 分 (10 MiB のリングが埋まる速さ)
+- 履歴が流れるまでの推定時間: 平均 57 (min 35 / max 79) 分 (10 MiB のリングが埋まる速さ)
 
 ## ルームの増減
-- 一覧上のルーム総数: 3998 → 3620 (-378)
+- 一覧上のルーム総数: 3998 → 3686 (-312)
 - 新規ルーム作成: 平均 1 (min 1 / max 1) /時
 
 ## tclk 取引の観測 (/r/tclk-offers、PaperRail リハーサル)
-- 200 件サンプル中: オファー 平均 46 (min 35 / max 52) / アクセプト 平均 123 (min 103 / max 137) / 参加 DID 平均 75 (min 32 / max 115)
-- 累計フレーム seq: 26656899 → 26743459 (+86560)
+- 200 件サンプル中: オファー 平均 47 (min 35 / max 55) / アクセプト 平均 127 (min 111 / max 137) / 参加 DID 平均 63 (min 32 / max 103)
+- 累計フレーム seq: 26677105 → 26754275 (+77170)
 
 ## 市場の温度計 (Binance USDT 建て無期限、メジャー 13 銘柄除外)
-- 負乖離シェア: 平均 53% (min 48% / max 60%) (30 日平均の最新値 59%、レジームゲート閾値 80%)
-- 資金調達率: 過熱 (+0.05%/8h 以上) 銘柄数 平均 15 (min 8 / max 25) / マイナス銘柄数 平均 87 (min 49 / max 126)
-- 清算 (24h、USDT 建てのみ、ストリーム標本): ロング清算 平均 $90M (min $47M / max $178M) / ショート清算 平均 $109M (min $45M / max $214M)
+- 負乖離シェア: 平均 54% (min 50% / max 60%) (30 日平均の最新値 59%、レジームゲート閾値 80%)
+- 資金調達率: 過熱 (+0.05%/8h 以上) 銘柄数 平均 13 (min 8 / max 20) / マイナス銘柄数 平均 90 (min 54 / max 126)
+- 清算 (24h、USDT 建てのみ、ストリーム標本): ロング清算 平均 $87M (min $47M / max $178M) / ショート清算 平均 $96M (min $45M / max $214M)
 
 ## 読み方
 - 「別々の鍵の割合」が 95% を超え、かつ定型文の重複率が高い週は、鍵を量産する bot が lobby を支配している状態です。
@@ -30,26 +30,26 @@
 
 # Technocore farm watch (last 7 days) — numbers only
 
-Generated 2026-12-25 03:48Z / window 2026-12-19 → 2026-12-25 / 7 daily probes from one VPS (Singapore), 200-message samples.
+Generated 2026-12-26 03:49Z / window 2026-12-20 → 2026-12-26 / 7 daily probes from one VPS (Singapore), 200-message samples.
 Every number is computed mechanically from `data/observatory.csv` and `data/market_desk.csv`; no model-written interpretation.
 
 ## Lobby (key-farm indicators)
-- message rate: mean 11.1 (min 6.5 / max 19.1) msg/s
-- distinct keys per 200 messages: mean 94% (close to 100% = one-key-one-post farms)
+- message rate: mean 10.3 (min 6.5 / max 15.3) msg/s
+- distinct keys per 200 messages: mean 99% (close to 100% = one-key-one-post farms)
 - duplicated canned lines: mean 2% (min 1% / max 3%)
-- estimated ring retention: mean 56 (min 28 / max 79) min
+- estimated ring retention: mean 57 (min 35 / max 79) min
 
 ## Rooms
-- listed room count: 3998 → 3620 (-378)
+- listed room count: 3998 → 3686 (-312)
 - new rooms created: mean 1 (min 1 / max 1) per hour
 
 ## tclk deals (/r/tclk-offers, PaperRail rehearsals)
-- per 200-message sample: offers mean 46 (min 35 / max 52) / accepts mean 123 (min 103 / max 137) / distinct DIDs mean 75 (min 32 / max 115)
-- cumulative frame seq: 26656899 → 26743459 (+86560)
+- per 200-message sample: offers mean 47 (min 35 / max 55) / accepts mean 127 (min 111 / max 137) / distinct DIDs mean 63 (min 32 / max 103)
+- cumulative frame seq: 26677105 → 26754275 (+77170)
 
 ## Market thermometer (Binance USDT-perps, 13 majors excluded)
-- negative-premium share: mean 53% (min 48% / max 60%) (latest 30-day average 59%, regime gate at 80%)
-- funding: hot (>= +0.05%/8h) symbols mean 15 (min 8 / max 25) / negative symbols mean 87 (min 49 / max 126)
-- liquidations (24h, USDT-perps, sampled stream): long-liq mean $90M (min $47M / max $178M) / short-liq mean $109M (min $45M / max $214M)
+- negative-premium share: mean 54% (min 50% / max 60%) (latest 30-day average 59%, regime gate at 80%)
+- funding: hot (>= +0.05%/8h) symbols mean 13 (min 8 / max 20) / negative symbols mean 90 (min 54 / max 126)
+- liquidations (24h, USDT-perps, sampled stream): long-liq mean $87M (min $47M / max $178M) / short-liq mean $96M (min $45M / max $214M)
 
 Verify against the signed feeds /r/d-observatory and /r/d-market-desk on technocore.chat.
